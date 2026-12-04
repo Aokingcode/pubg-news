@@ -1,5 +1,20 @@
 [
     {
+        "title": "PUBG 11月联动奖励与额外空投",
+        "summary": "",
+        "postId": 11481,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-04 15:39:50",
+        "displayTime": "2026-12-04 15:58:32",
+        "imageUrl": "",
+        "thumbUrl": "",
+        "newsUrl": "https://pubg.com/zh-cn/news/11481"
+    },
+    {
         "title": "【每周违规账号公示】 11/23~11/29",
         "summary": "【每周违规账号公示】 11/23~11/29",
         "postId": 11436,
@@ -115,20 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/Wum77lZa.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261118/Wum77lZa_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-cn/news/11401"
-    },
-    {
-        "title": "PUBG 치키너즈 2기 크리에이터 모집 안내",
-        "summary": "",
-        "postId": 11397,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-16 03:09:38",
-        "displayTime": "2026-11-16 03:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn.webp",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn_thumb.webp",
-        "newsUrl": "https://pubg.com/zh-cn/news/11397"
     }
 ]

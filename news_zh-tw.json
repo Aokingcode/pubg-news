@@ -1,5 +1,20 @@
 [
     {
+        "title": "Notice on Rewards for the November Collaboration and Additional Drops ",
+        "summary": "",
+        "postId": 11481,
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-04 14:29:26",
+        "displayTime": "2026-12-04 15:58:32",
+        "imageUrl": "",
+        "thumbUrl": "",
+        "newsUrl": "https://pubg.com/zh-tw/news/11481"
+    },
+    {
         "title": "《絕地求生》反作弊行動！每週封鎖帳號名單 (11/23~11/29)",
         "summary": "",
         "postId": 11436,
@@ -115,20 +130,5 @@
         "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/bFELUe5F.jpg",
         "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261123/bFELUe5F_thumb.jpg",
         "newsUrl": "https://pubg.com/zh-tw/news/11401"
-    },
-    {
-        "title": "PUBG 치키너즈 2기 크리에이터 모집 안내",
-        "summary": "",
-        "postId": 11397,
-        "category": "notice",
-        "labels": [
-            "label_pc",
-            "label_console"
-        ],
-        "createdAt": "2026-11-16 03:09:38",
-        "displayTime": "2026-11-16 03:00:00",
-        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn.webp",
-        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261116/QFEvhXYn_thumb.webp",
-        "newsUrl": "https://pubg.com/zh-tw/news/11397"
     }
 ]
